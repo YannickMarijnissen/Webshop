@@ -1,0 +1,803 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\viewmodels\\createcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\viewmodels\\createcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\viewmodels\\categoryoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\viewmodels\\categoryoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\viewmodels\\orderoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\viewmodels\\orderoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\viewmodels\\productoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\viewmodels\\productoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Migrations\\20250909081227_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:webshop\\Migrations\\20250909081227_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\data\\webshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\data\\webshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\deleteorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\deleteorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\createorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\createorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\deletecategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\deletecategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\deleteproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\deleteproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\detailsproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\detailsproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\nutritionfact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\nutritionfact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\shoppingcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\shoppingcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\models\\checkoutformmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\models\\checkoutformmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\order\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\order\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\checkout\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\checkout\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|c:\\users\\yanni\\onedrive\\bureaublad\\webshop\\webshop\\webshop\\views\\shop\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C4AA101A-6CB6-40B3-BF07-4AFB43326E49}|webshop\\webshop.csproj|solutionrelative:webshop\\views\\shop\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateCategoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\ViewModels\\CreateCategoryViewModel.cs",
+              "RelativeDocumentMoniker": "webshop\\ViewModels\\CreateCategoryViewModel.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\ViewModels\\CreateCategoryViewModel.cs",
+              "RelativeToolTip": "webshop\\ViewModels\\CreateCategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:26:12.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryOverviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\ViewModels\\CategoryOverviewViewModel.cs",
+              "RelativeDocumentMoniker": "webshop\\ViewModels\\CategoryOverviewViewModel.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\ViewModels\\CategoryOverviewViewModel.cs",
+              "RelativeToolTip": "webshop\\ViewModels\\CategoryOverviewViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:22:02.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "webshop\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "webshop\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAADwv88AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T07:01:46.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\CreateCategory.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\CreateCategory.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\CreateCategory.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\CreateCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T07:33:00.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Categories.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\Categories.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\Categories.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\Categories.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\Categories.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T07:32:42.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\Products.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\Products.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T09:52:18.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\Category.cs",
+              "RelativeToolTip": "webshop\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:52:27.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderOverviewViewmodel.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\ViewModels\\OrderOverviewViewmodel.cs",
+              "RelativeDocumentMoniker": "webshop\\ViewModels\\OrderOverviewViewmodel.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\ViewModels\\OrderOverviewViewmodel.cs",
+              "RelativeToolTip": "webshop\\ViewModels\\OrderOverviewViewmodel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:22:13.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductOverviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\ViewModels\\ProductOverviewViewModel.cs",
+              "RelativeDocumentMoniker": "webshop\\ViewModels\\ProductOverviewViewModel.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\ViewModels\\ProductOverviewViewModel.cs",
+              "RelativeToolTip": "webshop\\ViewModels\\ProductOverviewViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:17:21.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250909081227_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Migrations\\20250909081227_InitialCreate.cs",
+              "RelativeDocumentMoniker": "webshop\\Migrations\\20250909081227_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Migrations\\20250909081227_InitialCreate.cs",
+              "RelativeToolTip": "webshop\\Migrations\\20250909081227_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T08:12:27.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WebshopDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Data\\WebshopDbContext.cs",
+              "RelativeDocumentMoniker": "webshop\\Data\\WebshopDbContext.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Data\\WebshopDbContext.cs",
+              "RelativeToolTip": "webshop\\Data\\WebshopDbContext.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAADwvzUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:56:57.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\Product.cs",
+              "RelativeToolTip": "webshop\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:52:07.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\Orders.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\Orders.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvycAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T09:51:35.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeleteOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\DeleteOrder.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\DeleteOrder.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\DeleteOrder.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\DeleteOrder.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T08:02:18.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\EditOrder.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\EditOrder.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\EditOrder.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\EditOrder.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvy0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T08:02:04.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\CreateOrder.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\CreateOrder.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\CreateOrder.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\CreateOrder.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvzEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T08:01:48.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeleteCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\DeleteCategory.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\DeleteCategory.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\DeleteCategory.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\DeleteCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T07:33:33.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DeleteProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\DeleteProduct.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\DeleteProduct.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\DeleteProduct.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\DeleteProduct.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvyoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T09:52:48.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\EditCategory.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\EditCategory.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\EditCategory.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\EditCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T07:33:22.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\OrderDetails.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\OrderDetails.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvyQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T07:32:13.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DetailsProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\DetailsProduct.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\DetailsProduct.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\DetailsProduct.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\DetailsProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T07:53:59.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\EditProduct.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\EditProduct.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\EditProduct.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv28AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T09:52:36.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NutritionFact.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\NutritionFact.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\NutritionFact.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\NutritionFact.cs",
+              "RelativeToolTip": "webshop\\Models\\NutritionFact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:37:31.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\CreateProduct.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\CreateProduct.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\CreateProduct.cshtml",
+              "ViewState": "AgIAAEoAAAAAAAAAAADwv2QAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T09:52:27.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAADwv1AAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T07:12:22.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ShoppingCartItem.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\ShoppingCartItem.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\ShoppingCartItem.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\ShoppingCartItem.cs",
+              "RelativeToolTip": "webshop\\Models\\ShoppingCartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:53:04.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\ShoppingCart.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\ShoppingCart.cs",
+              "RelativeToolTip": "webshop\\Models\\ShoppingCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T07:00:03.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\OrderItem.cs",
+              "RelativeToolTip": "webshop\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:52:49.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\Order.cs",
+              "RelativeToolTip": "webshop\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:52:37.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "webshop\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T07:07:19.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CheckoutFormModel.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\CheckoutFormModel.cs",
+              "RelativeDocumentMoniker": "webshop\\Models\\CheckoutFormModel.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Models\\CheckoutFormModel.cs",
+              "RelativeToolTip": "webshop\\Models\\CheckoutFormModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvygAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:18:48.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "webshop\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "webshop\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:55:12.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "webshop\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "webshop\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAwwA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:18:17.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\admin\\Index.cshtml",
+              "RelativeToolTip": "webshop\\Views\\admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-06T07:31:38.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Program.cs",
+              "RelativeDocumentMoniker": "webshop\\Program.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Program.cs",
+              "RelativeToolTip": "webshop\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwB4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T07:15:59.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\appsettings.json",
+              "RelativeDocumentMoniker": "webshop\\appsettings.json",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\appsettings.json",
+              "RelativeToolTip": "webshop\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-06T07:17:23.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Order\\Details.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Order\\Details.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Order\\Details.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Order\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T09:51:22.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Order\\History.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Order\\History.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Order\\History.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Order\\History.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T09:51:11.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "webshop\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\CartController.cs",
+              "RelativeToolTip": "webshop\\Controllers\\CartController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:56:11.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T07:09:11.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Checkout\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Checkout\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Checkout\\Confirmation.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Checkout\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T07:11:05.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Checkout\\Index.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Checkout\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T07:09:26.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "webshop\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "webshop\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:55:41.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T10:14:38.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Shop\\Index.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T07:07:53.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "webshop\\Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "webshop\\Controllers\\ShopController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:54:42.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Shop\\Details.cshtml",
+              "RelativeDocumentMoniker": "webshop\\Views\\Shop\\Details.cshtml",
+              "ToolTip": "C:\\Users\\yanni\\OneDrive\\Bureaublad\\Webshop\\webshop\\webshop\\Views\\Shop\\Details.cshtml",
+              "RelativeToolTip": "webshop\\Views\\Shop\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T07:08:04.64Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

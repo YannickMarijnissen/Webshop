@@ -1,0 +1,44 @@
+﻿@model webshop.Models.Product
+@{
+    ViewData["Title"] = "Product details";
+}
+
+<h1>@Model.Name</h1>
+
+<p><strong>Omschrijving:</strong> @Model.Description</p>
+<p><strong>Prijs:</strong> € @Model.Price</p>
+<p><strong>Rating:</strong> @Model.Rating</p>
+
+@if (!string.IsNullOrEmpty(Model.ImageUrl))
+{
+    <p><strong>Afbeelding:</strong></p>
+    <img src="@Model.ImageUrl" alt="@Model.Name" class="img-thumbnail" style="max-width:200px;" />
+}
+
+<h3>Nutrition Facts:</h3>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Naam</th>
+            <th>Waarde</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.NutritionFacts != null && Model.NutritionFacts.Any())
+        {
+            foreach (var nf in Model.NutritionFacts)
+            {
+                <tr>
+                    <td>@nf.Name</td>
+                    <td>@nf.Value</td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr><td colspan="2">Geen nutrition facts beschikbaar.</td></tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Products" class="btn btn-secondary mt-2">Terug naar producten</a>

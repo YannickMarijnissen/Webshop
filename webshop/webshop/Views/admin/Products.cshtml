@@ -1,0 +1,42 @@
+﻿@model webshop.ViewModels.ProductOverviewViewModel
+@{
+    ViewData["Title"] = "Admin - Producten";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-action="CreateProduct" method="get" class="mb-3">
+    <input type="submit" value="Nieuw product" class="btn btn-primary" />
+</form>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Naam</th>
+            <th>Omschrijving</th>
+            <th>Prijs</th>
+            <th>Rating</th>
+            <th>Categorie</th>
+            <th>Acties</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var product in Model.Products)
+        {
+            <tr>
+                <td>@product.Id</td>
+                <td>@product.Name</td>
+                <td>@product.Description</td>
+                <td>€ @product.Price</td>
+                <td>@product.Rating</td>
+                <td>@product.Category?.Name</td>
+                <td>
+                    <a class="btn btn-info btn-sm" asp-action="DetailsProduct" asp-route-id="@product.Id">Details</a>
+                    <a class="btn btn-warning btn-sm" asp-action="EditProduct" asp-route-id="@product.Id">Bewerken</a>
+                    <a class="btn btn-danger btn-sm" asp-action="DeleteProduct" asp-route-id="@product.Id">Verwijderen</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

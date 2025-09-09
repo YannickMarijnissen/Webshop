@@ -1,0 +1,56 @@
+﻿@model webshop.Models.CheckoutFormModel
+@{
+    ViewData["Title"] = "Checkout";
+}
+
+<h2 class="mb-4">💳 Checkout</h2>
+
+<form asp-action="Index" method="post" class="row g-3">
+    <div class="col-md-6">
+        <label asp-for="FullName" class="form-label"></label>
+        <input asp-for="FullName" class="form-control" />
+        <span asp-validation-for="FullName" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div class="col-12">
+        <label asp-for="Address" class="form-label"></label>
+        <input asp-for="Address" class="form-control" />
+        <span asp-validation-for="Address" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="PostalCode" class="form-label"></label>
+        <input asp-for="PostalCode" class="form-control" />
+        <span asp-validation-for="PostalCode" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="City" class="form-label"></label>
+        <input asp-for="City" class="form-control" />
+        <span asp-validation-for="City" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="CardNumber" class="form-label"></label>
+        <input asp-for="CardNumber" class="form-control" />
+        <span asp-validation-for="CardNumber" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Expiry" class="form-label"></label>
+        <input asp-for="Expiry" class="form-control" placeholder="MM/YY" />
+        <span asp-validation-for="Expiry" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="CVC" class="form-label"></label>
+        <input asp-for="CVC" class="form-control" />
+        <span asp-validation-for="CVC" class="text-danger"></span>
+    </div>
+    <div class="col-12 text-end">
+        <button type="submit" class="btn btn-primary btn-lg">Betaal nu 💳</button>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

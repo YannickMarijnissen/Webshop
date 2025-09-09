@@ -1,0 +1,17 @@
+﻿@model webshop.Models.Category
+@{
+    ViewData["Title"] = "Categorie bewerken";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-action="EditCategory" method="get">
+    <input type="hidden" asp-for="Id" />
+    <div class="form-group">
+        <label>Naam</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-2">Opslaan</button>
+    <a asp-action="Categories" class="btn btn-secondary mt-2">Annuleren</a>
+</form>

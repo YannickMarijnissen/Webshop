@@ -1,0 +1,34 @@
+﻿@model webshop.ViewModels.CategoryOverviewViewModel
+
+@{
+    ViewData["Title"] = "Categorieën";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-action="CreateCategory" method="get" class="mb-3">
+    <input type="submit" value="Nieuwe categorie" class="btn btn-primary" />
+</form>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Naam</th>
+            <th>Acties</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var category in Model.Categories)
+        {
+            <tr>
+                <td>@category.Id</td>
+                <td>@category.Name</td>
+                <td>
+                    <a class="btn btn-warning btn-sm" asp-action="EditCategory" asp-route-id="@category.Id">Bewerken</a>
+                    <a class="btn btn-danger btn-sm" asp-action="DeleteCategory" asp-route-id="@category.Id">Verwijderen</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

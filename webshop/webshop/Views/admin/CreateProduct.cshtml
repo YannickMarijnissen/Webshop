@@ -1,0 +1,100 @@
+﻿@model webshop.Models.Product
+@{
+    ViewData["Title"] = "Nieuw product";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form asp-action="CreateProduct" method="get">
+    <div class="form-group">
+        <label>Naam</label>
+        <input asp-for="Name" class="form-control" placeholder="Naam product" />
+    </div>
+
+    <div class="form-group">
+        <label>Omschrijving</label>
+        <input asp-for="Description" class="form-control" placeholder="Omschrijving" />
+    </div>
+
+    <div class="form-group">
+        <label>Prijs</label>
+        <input asp-for="Price" class="form-control" placeholder="Prijs" />
+    </div>
+
+    <div class="form-group">
+        <label>Rating</label>
+        <input asp-for="Rating" class="form-control" placeholder="Rating" />
+    </div>
+
+    <div class="form-group">
+        <label>Afbeelding URL</label>
+        <input asp-for="ImageUrl" class="form-control" placeholder="/images/example.jpg" />
+    </div>
+
+    <div class="form-group">
+        <label>Categorie</label>
+        <select id="categorySelect" class="form-control">
+            <option value="">Selecteer categorie</option>
+            <option value="Protein">Protein</option>
+            <option value="PreWorkout">Pre-Workout</option>
+            <option value="Creatine">Creatine</option>
+        </select>
+    </div>
+
+    <div id="nutritionFactsContainer">
+        <!-- Hier komen de nutrition fact velden dynamisch -->
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-2">Opslaan</button>
+</form>
+
+@section Scripts {
+    <script>
+        const container = document.getElementById('nutritionFactsContainer');
+        const select = document.getElementById('categorySelect');
+
+        select.addEventListener('change', function() {
+            container.innerHTML = ''; // reset fields
+            const category = select.value;
+
+            if(category === 'Protein') {
+                container.innerHTML = `
+                    <h4>Nutrition Facts</h4>
+                    <div class="form-group">
+                        <label>Protein (g)</label>
+                        <input name="NutritionFacts[0].Name" value="Protein" class="form-control" readonly />
+                        <input name="NutritionFacts[0].Value" class="form-control" placeholder="24g" />
+                    </div>
+                    <div class="form-group">
+                        <label>Calories (kcal)</label>
+                        <input name="NutritionFacts[1].Name" value="Calories" class="form-control" readonly />
+                        <input name="NutritionFacts[1].Value" class="form-control" placeholder="120 kcal" />
+                    </div>
+                `;
+            } else if(category === 'PreWorkout') {
+                container.innerHTML = `
+                    <h4>Nutrition Facts</h4>
+                    <div class="form-group">
+                        <label>Caffeine (mg)</label>
+                        <input name="NutritionFacts[0].Name" value="Caffeine" class="form-control" readonly />
+                        <input name="NutritionFacts[0].Value" class="form-control" placeholder="200mg" />
+                    </div>
+                    <div class="form-group">
+                        <label>Beta-Alanine (g)</label>
+                        <input name="NutritionFacts[1].Name" value="Beta-Alanine" class="form-control" readonly />
+                        <input name="NutritionFacts[1].Value" class="form-control" placeholder="3.2g" />
+                    </div>
+                `;
+            } else if(category === 'Creatine') {
+                container.innerHTML = `
+                    <h4>Nutrition Facts</h4>
+                    <div class="form-group">
+                        <label>Creatine (g)</label>
+                        <input name="NutritionFacts[0].Name" value="Creatine" class="form-control" readonly />
+                        <input name="NutritionFacts[0].Value" class="form-control" placeholder="5g" />
+                    </div>
+                `;
+            }
+        });
+    </script>
+}

@@ -1,0 +1,75 @@
+﻿@model webshop.Models.ShoppingCart
+@{
+    ViewData["Title"] = "Shopping Cart";
+}
+
+<h2 class="mb-4">🛒 Winkelmandje</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+
+@if (!Model.Items.Any())
+{
+    <p>Je winkelmandje is leeg.</p>
+}
+else
+{
+    <table class="table table-striped align-middle">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Prijs</th>
+                <th>Aantal</th>
+                <th>Subtotaal</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Items)
+            {
+                <tr>
+                    <td>
+                        <img src="@item.ImageUrl" alt="@item.Name" width="60" class="me-2" />
+                        @item.Name
+                    </td>
+                    <td>€@item.Price</td>
+                    <td>
+                        <form asp-action="UpdateQuantity" method="post" class="d-flex quantity-form">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <input type="number" name="quantity" value="@item.Quantity" min="1" class="form-control" style="width: 80px;" onchange="this.form.submit()" />
+                        </form>
+                    </td>
+                    <td>€@(item.Price * item.Quantity)</td>
+                    <td>
+                        <form asp-action="RemoveItem" method="post">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <button type="submit" class="btn btn-danger">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="3" class="text-end">Totaal:</th>
+                <th>€@Model.TotalPrice</th>
+                <th></th>
+            </tr>
+        </tfoot>
+    </table>
+
+    <a href="/Shop/Index" class="btn btn-success me-2"><i class="bi bi-arrow-left"></i> Verder winkelen</a>
+    <form asp-controller="Checkout" asp-action="Index" method="get" class="d-inline">
+        <button type="submit" class="btn btn-primary">
+            <i class="bi bi-credit-card"></i> Afrekenen
+        </button>
+    </form>
+
+}
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">

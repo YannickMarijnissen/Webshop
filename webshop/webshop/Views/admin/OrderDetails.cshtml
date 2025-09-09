@@ -1,0 +1,36 @@
+﻿@model webshop.Models.Order
+@{
+    ViewData["Title"] = "Order details";
+}
+
+<h1>Order #@Model.Id</h1>
+
+<p><strong>Gebruiker:</strong> @Model.UserId</p>
+<p><strong>Datum:</strong> @Model.OrderDate.ToShortDateString()</p>
+<p><strong>Status:</strong> @Model.Status</p>
+<p><strong>Verzendadres:</strong> @Model.ShippingAddress</p>
+
+<h3>Items:</h3>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Prijs</th>
+            <th>Aantal</th>
+            <th>Totaal</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Items)
+        {
+            <tr>
+                <td>@item.ProductName</td>
+                <td>€ @item.Price</td>
+                <td>@item.Quantity</td>
+                <td>€ @(item.Price * item.Quantity)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Orders" class="btn btn-secondary mt-2">Terug naar orders</a>
