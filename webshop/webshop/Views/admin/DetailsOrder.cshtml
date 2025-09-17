@@ -1,0 +1,20 @@
+﻿@model webshop.ViewModels.OrderDetailsViewModel
+
+<h1>Bestelling Details</h1>
+
+<p><strong>Gebruiker:</strong> @Model.UserId</p>
+<p><strong>Adres:</strong> @Model.ShippingAddress</p>
+<p><strong>Status:</strong> @Model.Status</p>
+<p><strong>Datum:</strong> @Model.OrderDate</p>
+
+<p><strong>Producten:</strong></p>
+<ul>
+    @foreach (var p in Model.ProductNames)
+    {
+        <li>@p</li>
+    }
+</ul>
+
+<p><strong>Totaal:</strong> € @Model.Total</p>
+
+<a asp-action="Orders" class="btn btn-secondary">Terug naar orders</a>

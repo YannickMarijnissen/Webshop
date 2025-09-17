@@ -1,6 +1,6 @@
-﻿@model webshop.Models.ShoppingCart
+﻿@model webshop.ViewModels.ShoppingCartViewModel
 @{
-    ViewData["Title"] = "Shopping Cart";
+    ViewData["Title"] = "Winkelmandje";
 }
 
 <h2 class="mb-4">🛒 Winkelmandje</h2>
@@ -31,20 +31,21 @@ else
             {
                 <tr>
                     <td>
-                        <img src="@item.ImageUrl" alt="@item.Name" width="60" class="me-2" />
+                        <img src="@(!string.IsNullOrEmpty(item.ImageUrl) ? item.ImageUrl : "https://via.placeholder.com/60")"
+                             alt="@item.Name" width="60" class="me-2" />
                         @item.Name
                     </td>
                     <td>€@item.Price</td>
                     <td>
-                        <form asp-action="UpdateQuantity" method="post" class="d-flex quantity-form">
-                            <input type="hidden" name="id" value="@item.Id" />
+                        <form asp-action="UpdateQuantity" method="post" class="d-flex">
+                            <input type="hidden" name="id" value="@item.ProductId" />
                             <input type="number" name="quantity" value="@item.Quantity" min="1" class="form-control" style="width: 80px;" onchange="this.form.submit()" />
                         </form>
                     </td>
-                    <td>€@(item.Price * item.Quantity)</td>
+                    <td>€@item.SubTotal</td>
                     <td>
                         <form asp-action="RemoveItem" method="post">
-                            <input type="hidden" name="id" value="@item.Id" />
+                            <input type="hidden" name="id" value="@item.ProductId" />
                             <button type="submit" class="btn btn-danger">
                                 <i class="bi bi-trash"></i>
                             </button>
@@ -68,8 +69,6 @@ else
             <i class="bi bi-credit-card"></i> Afrekenen
         </button>
     </form>
-
 }
 
-<!-- Bootstrap Icons -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">

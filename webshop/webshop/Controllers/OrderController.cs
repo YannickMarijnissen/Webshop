@@ -1,45 +1,69 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using webshop.Models;
-using System;
-using System.Collections.Generic;
+using Microsoft.EntityFrameworkCore;
+using webshop.Data;
+using webshop.ViewModels;
 
 namespace webshop.Controllers
 {
     public class OrderController : Controller
     {
-        private static readonly List<Order> _dummyOrders = new List<Order>
-        {
-            new Order
-            {
-                Id = 1001,
-                OrderDate = DateTime.Now.AddDays(-2),
-                Items = new List<OrderItem>
-                {
-                    new OrderItem { ProductName = "Whey Protein", Price = 29.99m, Quantity = 2 },
-                    new OrderItem { ProductName = "Creatine", Price = 19.99m, Quantity = 1 }
-                }
-            },
-            new Order
-            {
-                Id = 1002,
-                OrderDate = DateTime.Now.AddDays(-5),
-                Items = new List<OrderItem>
-                {
-                    new OrderItem { ProductName = "Pre-Workout", Price = 24.99m, Quantity = 1 }
-                }
-            }
-        };
+        private readonly WebshopDbContext _context;
 
-        public IActionResult History()
+        public OrderController(WebshopDbContext context)
         {
-            return View(_dummyOrders);
+            _context = context;
         }
 
-        public IActionResult Details(int id)
+        // Geschiedenis van orders
+        public async Task<IActionResult> History()
         {
-            var order = _dummyOrders.Find(o => o.Id == id);
+            var orders = await _context.Orders
+                                       .Include(o => o.Items)
+                                       .ThenInclude(i => i.Product)
+                                       .OrderByDescending(o => o.OrderDate)
+                                       .ToListAsync();
+
+            var vm = new OrderHistoryViewModel
+            {
+                Orders = orders.Select(o => new OrderViewModel
+                {
+                    Id = o.Id,
+                    OrderDate = o.OrderDate,
+                    Items = o.Items.Select(i => new OrderItemViewModel
+                    {
+                        ProductName = i.Product.Name,
+                        Price = i.Price,
+                        Quantity = i.Quantity
+                    }).ToList()
+                }).ToList()
+            };
+
+            return View(vm);
+        }
+
+        // Details van een specifieke order
+        public async Task<IActionResult> Details(int id)
+        {
+            var order = await _context.Orders
+                                      .Include(o => o.Items)
+                                      .ThenInclude(i => i.Product)
+                                      .FirstOrDefaultAsync(o => o.Id == id);
+
             if (order == null) return NotFound();
-            return View(order);
+
+            var vm = new OrderViewModel
+            {
+                Id = order.Id,
+                OrderDate = order.OrderDate,
+                Items = order.Items.Select(i => new OrderItemViewModel
+                {
+                    ProductName = i.Product.Name,
+                    Price = i.Price,
+                    Quantity = i.Quantity
+                }).ToList()
+            };
+
+            return View(vm);
         }
     }
 }

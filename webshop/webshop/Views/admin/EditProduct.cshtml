@@ -1,111 +1,55 @@
-﻿@model webshop.Models.Product
+﻿@model webshop.ViewModels.EditProductViewModel
+
 @{
-    ViewData["Title"] = "Product bewerken";
+    ViewData["Title"] = "Edit Product";
 }
 
-<h1>@ViewData["Title"]</h1>
+<h2>Edit Product</h2>
 
-<form asp-action="EditProduct" method="get">
+<form asp-action="EditProduct" method="post" enctype="multipart/form-data">
     <input type="hidden" asp-for="Id" />
 
-    <div class="form-group">
-        <label>Naam</label>
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
         <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
-        <label>Omschrijving</label>
-        <input asp-for="Description" class="form-control" />
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
-        <label>Prijs</label>
+    <div class="mb-3">
+        <label asp-for="Price" class="form-label"></label>
         <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
-        <label>Rating</label>
-        <input asp-for="Rating" class="form-control" />
+    <div class="mb-3">
+        <label asp-for="Stock" class="form-label"></label>
+        <input asp-for="Stock" class="form-control" />
+        <span asp-validation-for="Stock" class="text-danger"></span>
     </div>
 
-    <div class="form-group">
-        <label>Afbeelding URL</label>
-        <input asp-for="ImageUrl" class="form-control" />
+    <div class="mb-3">
+        <label class="form-label">Current Image</label><br />
+        <img src="@ViewBag.CurrentImage" alt="Product Image" width="150" />
     </div>
 
-    <div class="form-group">
-        <label>Categorie</label>
-        <select id="categorySelect" class="form-control">
-            <option value="">Selecteer categorie</option>
-            <option value="Protein" selected="@(Model.Name.Contains("Protein") ? "selected" : null)">Protein</option>
-            <option value="PreWorkout" selected="@(Model.Name.Contains("Pre-Workout") ? "selected" : null)">Pre-Workout</option>
-            <option value="Creatine" selected="@(Model.Name.Contains("Creatine") ? "selected" : null)">Creatine</option>
-        </select>
+    <div class="mb-3">
+        <label asp-for="ImageUrl" class="form-label">Upload New Image</label>
+        <input asp-for="ImageUrl" type="file" class="form-control" />
+        <span asp-validation-for="ImageUrl" class="text-danger"></span>
     </div>
 
-    <div id="nutritionFactsContainer">
-        <!-- JS vult dit automatisch met dummy values -->
+    <div class="mb-3">
+        <label asp-for="CategoryId" class="form-label">Category</label>
+        <select asp-for="CategoryId" asp-items="Model.Categories" class="form-select"></select>
+        <span asp-validation-for="CategoryId" class="text-danger"></span>
     </div>
 
-    <button type="submit" class="btn btn-primary mt-2">Opslaan</button>
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Products" class="btn btn-secondary">Cancel</a>
 </form>
-
-@section Scripts {
-    <script>
-        const container = document.getElementById('nutritionFactsContainer');
-        const select = document.getElementById('categorySelect');
-
-        // Dummy data voor NutritionFacts
-        const dummyProduct = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model ?? new webshop.Models.Product()));
-
-        function populateNutritionFacts(category) {
-            container.innerHTML = '';
-
-            if(category === 'Protein') {
-                container.innerHTML = `
-                    <h4>Nutrition Facts</h4>
-                    <div class="form-group">
-                        <label>Protein (g)</label>
-                        <input name="NutritionFacts[0].Name" value="Protein" class="form-control" readonly />
-                        <input name="NutritionFacts[0].Value" class="form-control" value="${dummyProduct.NutritionFacts.find(f => f.Name === 'Protein')?.Value || '24g'}" />
-                    </div>
-                    <div class="form-group">
-                        <label>Calories (kcal)</label>
-                        <input name="NutritionFacts[1].Name" value="Calories" class="form-control" readonly />
-                        <input name="NutritionFacts[1].Value" class="form-control" value="${dummyProduct.NutritionFacts.find(f => f.Name === 'Calories')?.Value || '120 kcal'}" />
-                    </div>
-                `;
-            } else if(category === 'PreWorkout') {
-                container.innerHTML = `
-                    <h4>Nutrition Facts</h4>
-                    <div class="form-group">
-                        <label>Caffeine (mg)</label>
-                        <input name="NutritionFacts[0].Name" value="Caffeine" class="form-control" readonly />
-                        <input name="NutritionFacts[0].Value" class="form-control" value="${dummyProduct.NutritionFacts.find(f => f.Name === 'Caffeine')?.Value || '200mg'}" />
-                    </div>
-                    <div class="form-group">
-                        <label>Beta-Alanine (g)</label>
-                        <input name="NutritionFacts[1].Name" value="Beta-Alanine" class="form-control" readonly />
-                        <input name="NutritionFacts[1].Value" class="form-control" value="${dummyProduct.NutritionFacts.find(f => f.Name === 'Beta-Alanine')?.Value || '3.2g'}" />
-                    </div>
-                `;
-            } else if(category === 'Creatine') {
-                container.innerHTML = `
-                    <h4>Nutrition Facts</h4>
-                    <div class="form-group">
-                        <label>Creatine (g)</label>
-                        <input name="NutritionFacts[0].Name" value="Creatine" class="form-control" readonly />
-                        <input name="NutritionFacts[0].Value" class="form-control" value="${dummyProduct.NutritionFacts.find(f => f.Name === 'Creatine')?.Value || '5g'}" />
-                    </div>
-                `;
-            }
-        }
-
-        // initial populate based on current product
-        populateNutritionFacts(select.value);
-
-        select.addEventListener('change', function() {
-            populateNutritionFacts(this.value);
-        });
-    </script>
-}

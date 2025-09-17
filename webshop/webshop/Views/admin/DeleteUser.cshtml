@@ -1,0 +1,17 @@
+﻿@model webshop.ViewModels.DeleteUserViewModel
+@{
+    ViewData["Title"] = "Delete User";
+}
+
+<h2>Delete User</h2>
+<p>Weet je zeker dat je deze user wilt verwijderen?</p>
+
+<div class="alert alert-warning">
+    <strong>@Model.Email</strong>
+</div>
+
+<form asp-action="DeleteUser" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Users" class="btn btn-secondary">Cancel</a>
+</form>

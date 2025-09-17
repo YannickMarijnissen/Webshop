@@ -1,10 +1,9 @@
-﻿@model webshop.Models.Order
+﻿@model webshop.ViewModels.OrderViewModel
 @{
     ViewData["Title"] = $"Order #{Model.Id}";
 }
 
 <h2 class="mb-4">📦 Order Details - #@Model.Id</h2>
-
 <p><strong>Datum:</strong> @Model.OrderDate.ToString("dd/MM/yyyy")</p>
 
 <table class="table table-striped align-middle">

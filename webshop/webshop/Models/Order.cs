@@ -1,15 +1,14 @@
-﻿    namespace webshop.Models
+﻿namespace webshop.Models
+{
+    public class Order
     {
-        public class Order
-        {
-            public int Id { get; set; }
-            public string UserId { get; set; }
-            public DateTime OrderDate { get; set; }
-
-            public List<OrderItem> Items { get; set; } = new List<OrderItem>();
-
-        public string ShippingAddress { get; set; }
+        public int Id { get; set; }
+        public string UserId { get; set; } = string.Empty;
+        public DateTime OrderDate { get; set; }
+        public string ShippingAddress { get; set; } = string.Empty;
         public string Status { get; set; } = "Pending";
+        // Toegevoegde property voor totaal
         public decimal Total => Items.Sum(i => i.SubTotal);
-        }
+        public ICollection<OrderItem> Items { get; set; } = new List<OrderItem>();
     }
+}

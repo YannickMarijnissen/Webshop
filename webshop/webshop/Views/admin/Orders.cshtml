@@ -1,35 +1,37 @@
-﻿@model IEnumerable<webshop.Models.Order>
+﻿@model webshop.ViewModels.OrderOverviewViewModel
+
 @{
-    ViewData["Title"] = "Admin - Orders";
+    ViewData["Title"] = "Orders";
 }
 
 <h1>@ViewData["Title"]</h1>
 
-<!-- Knop om nieuwe order aan te maken -->
 <form asp-action="CreateOrder" method="get" class="mb-3">
-    <button type="submit" class="btn btn-primary">Nieuwe Order</button>
+    <input type="submit" value="Nieuwe order" class="btn btn-primary" />
 </form>
 
 <table class="table table-bordered table-striped">
     <thead>
         <tr>
             <th>Id</th>
-            <th>Gebruiker</th>
-            <th>Datum</th>
+            <th>UserId</th>
+            <th>Orderdatum</th>
             <th>Status</th>
+            <th>Totaal</th>
             <th>Acties</th>
         </tr>
     </thead>
     <tbody>
-        @foreach (var order in Model)
+        @foreach (var order in Model.Orders)
         {
             <tr>
                 <td>@order.Id</td>
                 <td>@order.UserId</td>
                 <td>@order.OrderDate.ToShortDateString()</td>
                 <td>@order.Status</td>
+                <td>€ @order.Total</td>
                 <td>
-                    <a class="btn btn-info btn-sm" asp-action="OrderDetails" asp-route-id="@order.Id">Details</a>
+                    <a class="btn btn-info btn-sm" asp-action="DetailsOrder" asp-route-id="@order.Id">Details</a>
                     <a class="btn btn-warning btn-sm" asp-action="EditOrder" asp-route-id="@order.Id">Bewerken</a>
                     <a class="btn btn-danger btn-sm" asp-action="DeleteOrder" asp-route-id="@order.Id">Verwijderen</a>
                 </td>

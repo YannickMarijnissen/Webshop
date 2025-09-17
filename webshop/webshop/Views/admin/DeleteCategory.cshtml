@@ -1,4 +1,4 @@
-﻿@model webshop.Models.Category
+﻿@model webshop.ViewModels.DeleteCategoryViewModel
 @{
     ViewData["Title"] = "Categorie verwijderen";
 }
@@ -8,8 +8,14 @@
 <p>Weet je zeker dat je deze categorie wilt verwijderen?</p>
 <p><strong>@Model.Name</strong></p>
 
-<form asp-action="DeleteCategory" method="get">
+<form asp-action="DeleteCategory" method="post">
     <input type="hidden" asp-for="Id" />
     <button type="submit" class="btn btn-danger">Verwijderen</button>
     <a asp-action="Categories" class="btn btn-secondary">Annuleren</a>
 </form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

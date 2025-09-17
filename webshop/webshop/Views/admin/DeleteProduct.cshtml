@@ -1,42 +1,27 @@
-﻿@model webshop.Models.Product
+﻿@model webshop.ViewModels.DeleteProductViewModel
 @{
     ViewData["Title"] = "Product verwijderen";
 }
 
 <h1>@ViewData["Title"]</h1>
 
-<p>Weet je zeker dat je dit product wilt verwijderen?</p>
-
-<div class="card mb-3" style="max-width: 500px;">
-    <div class="card-body">
-        <h5 class="card-title">@Model.Name</h5>
-        <p class="card-text"><strong>Omschrijving:</strong> @Model.Description</p>
-        <p class="card-text"><strong>Prijs:</strong> € @Model.Price</p>
-        <p class="card-text"><strong>Rating:</strong> @Model.Rating</p>
-        @if (!string.IsNullOrEmpty(Model.ImageUrl))
-        {
-            <img src="@Model.ImageUrl" alt="@Model.Name" class="img-thumbnail" style="max-width:150px;" />
-        }
-    </div>
+<div class="alert alert-danger">
+    <p>Weet je zeker dat je dit product wilt verwijderen?</p>
 </div>
 
-<h4>Nutrition Facts:</h4>
-@if (Model.NutritionFacts != null && Model.NutritionFacts.Any())
-{
-    <ul>
-        @foreach (var nf in Model.NutritionFacts)
-        {
-            <li>@nf.Name: @nf.Value</li>
-        }
-    </ul>
-}
-else
-{
-    <p>Geen nutrition facts beschikbaar.</p>
-}
+<div>
+    <strong>Naam:</strong> @Model.Name <br />
+    <strong>Omschrijving:</strong> @Model.Description <br />
+    <strong>Prijs:</strong> € @Model.Price <br />
+    <strong>Categorie:</strong> @Model.CategoryName <br />
+    @if (!string.IsNullOrEmpty(Model.ImageUrl))
+    {
+        <img src="@Model.ImageUrl" alt="@Model.Name" class="img-thumbnail" style="max-width:200px;" />
+    }
+</div>
 
-<form asp-action="DeleteProduct" method="get">
+<form asp-action="DeleteProduct" method="post">
     <input type="hidden" asp-for="Id" />
-    <button type="submit" class="btn btn-danger">Verwijderen</button>
-    <a asp-action="Products" class="btn btn-secondary">Annuleren</a>
+    <button type="submit" class="btn btn-danger mt-2">Verwijderen</button>
+    <a asp-action="Products" class="btn btn-secondary mt-2">Annuleren</a>
 </form>

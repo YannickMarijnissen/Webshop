@@ -1,21 +1,31 @@
 using Microsoft.AspNetCore.Mvc;
-using webshop.Models;
-using System.Collections.Generic;
+using Microsoft.EntityFrameworkCore;
+using webshop.Data;
+using webshop.ViewModels;
 
 namespace webshop.Controllers
 {
     public class HomeController : Controller
     {
-        private static readonly List<Product> _dummyProducts = new List<Product>
-        {
-            new Product { Id = 1, Name = "Whey Protein", Price = 29.99m, Description = "High quality whey protein powder.", ImageUrl="https://via.placeholder.com/300x200", Rating=4.7 },
-            new Product { Id = 2, Name = "Creatine", Price = 19.99m, Description = "Creatine monohydrate for strength and endurance.", ImageUrl="https://via.placeholder.com/300x200", Rating=4.6 },
-            new Product { Id = 3, Name = "Pre-Workout", Price = 24.99m, Description = "Boost energy and focus before training.", ImageUrl="https://via.placeholder.com/300x200", Rating=4.4 }
-        };
+        private readonly WebshopDbContext _context;
 
-        public IActionResult Index()
+        public HomeController(WebshopDbContext context)
         {
-            return View(_dummyProducts);
+            _context = context;
+        }
+
+        public async Task<IActionResult> Index()
+        {
+            var vm = new ProductOverviewViewModel
+            {
+                // Haal enkel de eerste 3 producten op, bijv. nieuwste
+                Products = await _context.Products
+                                         .OrderByDescending(p => p.Id)
+                                         .Take(3)
+                                         .ToListAsync()
+            };
+
+            return View(vm);
         }
     }
 }

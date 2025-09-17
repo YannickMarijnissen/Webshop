@@ -1,5 +1,43 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
-@{
-}
+﻿@model webshop.ViewModels.ProductCartViewModel
+
+<div class="container my-5">
+    <div class="row g-4">
+        <div class="col-md-6">
+            <img src="@(!string.IsNullOrEmpty(Model.ImageUrl) ? Model.ImageUrl : "https://via.placeholder.com/400x400")"
+                 alt="@Model.Name"
+                 class="img-fluid rounded shadow-sm" />
+        </div>
+
+        <div class="col-md-6 d-flex flex-column">
+            <h1 class="fw-bold">@Model.Name</h1>
+            <p class="text-muted">@Model.Description</p>
+            <p class="fw-bold text-primary display-5">€@Model.Price</p>
+
+            @if (!string.IsNullOrEmpty(Model.CartMessage))
+            {
+                <div class="alert alert-success alert-dismissible fade show mt-3">
+                    @Model.CartMessage
+                    <div class="mt-2">
+                        <a href="/Shop/Index" class="btn btn-sm btn-secondary">Verder winkelen</a>
+                        <a href="/Cart/Index" class="btn btn-sm btn-primary">Naar winkelmandje</a>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            <form asp-controller="Shop" asp-action="AddToCart" method="post" class="mt-4">
+                <input type="hidden" name="ProductId" value="@Model.Id" />
+                <div class="mb-3">
+                    <label for="quantity" class="form-label">Aantal</label>
+                    <input type="number" name="Quantity" id="quantity" class="form-control" value="1" min="1" required />
+                </div>
+
+                <button type="submit" class="btn btn-warning btn-lg fw-bold">
+                    🛒 Toevoegen aan winkelmandje
+                </button>
+            </form>
+
+            <a asp-action="Index" asp-controller="Shop" class="btn btn-secondary mt-3">Terug naar shop</a>
+        </div>
+    </div>
+</div>

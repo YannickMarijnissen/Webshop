@@ -1,4 +1,5 @@
-﻿@model webshop.Models.Order
+﻿@model webshop.ViewModels.DeleteOrderViewModel
+
 @{
     ViewData["Title"] = "Order verwijderen";
 }
@@ -6,21 +7,10 @@
 <h1>@ViewData["Title"]</h1>
 
 <p>Weet je zeker dat je deze order wilt verwijderen?</p>
+<p><strong>Order Id: @Model.Id</strong></p>
+<p><strong>UserId: @Model.UserId</strong></p>
 
-<p><strong>Order Id:</strong> @Model.Id</p>
-<p><strong>Gebruiker:</strong> @Model.UserId</p>
-<p><strong>Status:</strong> @Model.Status</p>
-<p><strong>Verzendadres:</strong> @Model.ShippingAddress</p>
-
-<h4>Items</h4>
-<ul>
-    @foreach (var item in Model.Items)
-    {
-        <li>@item.ProductName - €@item.Price x @item.Quantity = €@(item.Price * item.Quantity)</li>
-    }
-</ul>
-
-<form asp-action="DeleteOrder" method="get">
+<form asp-action="DeleteOrder" method="post">
     <input type="hidden" asp-for="Id" />
     <button type="submit" class="btn btn-danger">Verwijderen</button>
     <a asp-action="Orders" class="btn btn-secondary">Annuleren</a>

@@ -1,47 +1,69 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using System.Text.Json;
 using webshop.Models;
-using System.Collections.Generic;
+using webshop.ViewModels;
 
-namespace webshop.Controllers
+public class CartController : Controller
 {
-    public class CartController : Controller
+    // Winkelmandje pagina
+    public IActionResult Index()
     {
-        private static readonly ShoppingCart _dummyCart = new ShoppingCart
+        var cartJson = HttpContext.Session.GetString("Cart");
+        var cartItems = string.IsNullOrEmpty(cartJson)
+            ? new List<ShoppingCartItem>()
+            : JsonSerializer.Deserialize<List<ShoppingCartItem>>(cartJson)!;
+
+        var vm = new ShoppingCartViewModel
         {
-            Items = new List<ShoppingCartItem>
+            Items = cartItems.Select(c => new ShoppingCartItemViewModel
             {
-                new ShoppingCartItem { Id = 1, Name = "Whey Protein", Price = 29.99m, Quantity = 2, ImageUrl="https://via.placeholder.com/100x100" },
-                new ShoppingCartItem { Id = 2, Name = "Creatine", Price = 19.99m, Quantity = 1, ImageUrl="https://via.placeholder.com/100x100" }
-            }
+                ProductId = c.ProductId,
+                Name = c.Name,
+                Price = c.Price,
+                Quantity = c.Quantity,
+                ImageUrl = c.ImageUrl
+            }).ToList()
         };
 
-        public IActionResult Index()
+        return View(vm);
+    }
+
+    // Item verwijderen
+    [HttpPost]
+    public IActionResult RemoveItem(int id)
+    {
+        var cartJson = HttpContext.Session.GetString("Cart");
+        var cart = string.IsNullOrEmpty(cartJson)
+            ? new List<ShoppingCartItem>()
+            : JsonSerializer.Deserialize<List<ShoppingCartItem>>(cartJson)!;
+
+        var item = cart.FirstOrDefault(c => c.ProductId == id);
+        if (item != null)
         {
-            return View(_dummyCart);
+            cart.Remove(item);
+            HttpContext.Session.SetString("Cart", JsonSerializer.Serialize(cart));
         }
 
-        [HttpPost]
-        public IActionResult RemoveItem(int id)
+        TempData["Message"] = "Item verwijderd!";
+        return RedirectToAction("Index");
+    }
+
+    // Aantal bijwerken
+    [HttpPost]
+    public IActionResult UpdateQuantity(int id, int quantity)
+    {
+        var cartJson = HttpContext.Session.GetString("Cart");
+        var cart = string.IsNullOrEmpty(cartJson)
+            ? new List<ShoppingCartItem>()
+            : JsonSerializer.Deserialize<List<ShoppingCartItem>>(cartJson)!;
+
+        var item = cart.FirstOrDefault(c => c.ProductId == id);
+        if (item != null)
         {
-            var item = _dummyCart.Items.Find(i => i.Id == id);
-            if (item != null)
-            {
-                _dummyCart.Items.Remove(item);
-                TempData["Message"] = $"{item.Name} is verwijderd uit je winkelmandje.";
-            }
-            return RedirectToAction("Index");
+            item.Quantity = quantity;
+            HttpContext.Session.SetString("Cart", JsonSerializer.Serialize(cart));
         }
 
-        [HttpPost]
-        public IActionResult UpdateQuantity(int id, int quantity)
-        {
-            var item = _dummyCart.Items.Find(i => i.Id == id);
-            if (item != null)
-            {
-                item.Quantity = quantity;
-                TempData["Message"] = $"Aantal van {item.Name} is bijgewerkt.";
-            }
-            return RedirectToAction("Index");
-        }
+        return RedirectToAction("Index");
     }
 }

@@ -1,37 +1,42 @@
-﻿@model IEnumerable<webshop.Models.Product>
+﻿@model webshop.ViewModels.ProductOverviewViewModel
 @{
     ViewData["Title"] = "Home";
 }
 
-<!-- Hero Section -->
-<div class="jumbotron text-center p-5 bg-primary text-white rounded mb-5">
-    <h1 class="display-4">Welkom bij onze Webshop!</h1>
-    <p class="lead">Vind de beste supplementen voor jouw training en gezondheid.</p>
-    <a href="/Shop/Index" class="btn btn-light btn-lg">Shop Nu 🛒</a>
+<div class="jumbotron text-center p-5 bg-dark text-white rounded mb-5">
+    <h1 class="display-4 fw-bold">Welkom bij GymFit Store!</h1>
+    <p class="lead">Premium gymkleding en accessoires voor jouw workouts.</p>
+    <a href="/Shop/Index" class="btn btn-warning btn-lg fw-bold">Shop Nu 🏋️‍♂️</a>
 </div>
 
-<!-- Populaire Producten -->
-<h2 class="mb-4">🔥 Populaire Producten</h2>
+<h2 class="mb-4 text-center">🔥 Populaire Producten</h2>
 <div class="row g-4">
-    @foreach (var product in Model)
+    @foreach (var product in Model.Products.Take(3))
     {
-        <div class="col-md-4 col-lg-3">
+        <div class="col-sm-6 col-md-4 col-lg-3">
             <div class="card h-100 shadow-sm border-0">
-                <img src="@product.ImageUrl" class="card-img-top" alt="@product.Name" />
+                <img src="@(string.IsNullOrEmpty(product.ImageUrl) ? "https://via.placeholder.com/300x200?text=Geen+Afbeelding" : product.ImageUrl)"
+                     class="card-img-top"
+                     alt="@product.Name" />
                 <div class="card-body d-flex flex-column">
-                    <h5 class="card-title">@product.Name</h5>
-                    <p class="card-text text-muted">@product.Description</p>
-                    <p class="fw-bold text-primary">€@product.Price</p>
-                    <a href="/Shop/Index" class="btn btn-success mt-auto">Bekijk Product</a>
+                    <h5 class="card-title fw-bold">@product.Name</h5>
+                    <p class="card-text text-muted small">@product.Description</p>
+                    <p class="fw-bold text-primary mb-3">€@product.Price</p>
+
+                    <div class="mt-auto d-grid gap-2">
+                        <a href="/Shop/Details/@product.Id" class="btn btn-dark btn-sm mb-2 w-100">Bekijk Product</a>
+
+                        <form asp-controller="Shop" asp-action="AddToCart" method="post">
+                            <input type="hidden" name="ProductId" value="@product.Id" />
+
+                            <div class="input-group">
+                                <input type="number" name="Quantity" value="1" min="1" class="form-control" />
+                                <button type="submit" class="btn btn-warning">🛒 Toevoegen</button>
+                            </div>
+                        </form>
+                    </div>
                 </div>
             </div>
         </div>
     }
-</div>
-
-<!-- Call-to-Action Section -->
-<div class="my-5 text-center">
-    <h3>Wil je je prestaties verbeteren?</h3>
-    <p>Ontdek onze supplementen en start vandaag!</p>
-    <a href="/Shop/Index" class="btn btn-primary btn-lg">Shop Nu</a>
 </div>

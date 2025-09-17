@@ -1,11 +1,11 @@
-﻿@model IEnumerable<webshop.Models.Order>
+﻿@model webshop.ViewModels.OrderHistoryViewModel
 @{
     ViewData["Title"] = "Ordergeschiedenis";
 }
 
 <h2 class="mb-4">📜 Ordergeschiedenis</h2>
 
-@if (!Model.Any())
+@if (!Model.Orders.Any())
 {
     <p>Je hebt nog geen bestellingen.</p>
 }
@@ -21,7 +21,7 @@ else
             </tr>
         </thead>
         <tbody>
-            @foreach (var order in Model)
+            @foreach (var order in Model.Orders)
             {
                 <tr>
                     <td>@order.Id</td>
